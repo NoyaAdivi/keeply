@@ -1,165 +1,201 @@
+<div>
+
 <p align="center">
-  <a href="https://noyaadivi.github.io/keeply/"><img src="docs/readme/banner-en.svg" width="100%" alt="Keeply: never lose a receipt again. Snap a receipt, Keeply reads it, keeps the warranty date and reminds you before it ends"></a>
+  <a href="https://noyaadivi.github.io/keeply/"><img src="docs/readme/banner-en.svg" width="100%" alt="Keeply: Receipts and warranty keeper"></a>
 </p>
 
 <p align="center"><a href="README.he.md"><img src="docs/readme/lang-he.svg" height="44" alt="לגרסה בעברית"></a></p>
 
 <p align="center">
-  <a href="https://noyaadivi.github.io/keeply/"><img src="https://img.shields.io/badge/Open_Keeply-FBD5E0?style=for-the-badge&logo=googlechrome&logoColor=A03A5C" alt="Open Keeply"></a>
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Quick_start-FFD5C9?style=for-the-badge&logo=rocket&logoColor=A8483A" alt="Quick start"></a>
-  <a href="https://github.com/NoyaAdivi/keeply/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download_ZIP-D9F3E7?style=for-the-badge&logo=github&logoColor=1F7350" alt="Download ZIP"></a>
-  <a href="#how-it-works"><img src="https://img.shields.io/badge/How_it_works-DAD5FF?style=for-the-badge&logo=databricks&logoColor=5548C8" alt="How it works"></a>
+  <a href="https://noyaadivi.github.io/keeply/"><img src="https://img.shields.io/badge/Live_site-D4EBFB?style=for-the-badge&logo=googlechrome&logoColor=1B2D5C" alt="Live site"></a>
+  <a href="#how"><img src="https://img.shields.io/badge/How_it_works-DCF5EC?style=for-the-badge&logo=githubpages&logoColor=22745A" alt="How it works"></a>
+  <a href="#run-locally"><img src="https://img.shields.io/badge/Run_it_yourself-EFEBFD?style=for-the-badge&logo=rocket&logoColor=5A4FC0" alt="Run it yourself"></a>
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/keeply?color=DAD5FF&labelColor=5548C8" alt="License"></a>
-  <a href="https://github.com/NoyaAdivi/keeply/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/NoyaAdivi/keeply/tests.yml?branch=main&label=tests&labelColor=1F7350" alt="Tests"></a>
-  <a href="https://github.com/NoyaAdivi/keeply/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/keeply?color=FFD5C9&labelColor=A8483A" alt="Last commit"></a>
-  <a href="#privacy"><img src="https://img.shields.io/badge/data-stays_on_your_device-D9F3E7?labelColor=1F7350" alt="Data stays on your device"></a>
-  <a href="#tech-stack"><img src="https://img.shields.io/badge/cost-%240-FBD5E0?labelColor=A03A5C" alt="Cost: $0"></a>
+  <a href="https://github.com/NoyaAdivi/keeply/deployments"><img src="https://img.shields.io/badge/GitHub_Pages-live-DCF5EC?labelColor=22745A&logo=githubpages&logoColor=white" alt="GitHub Pages"></a>
+  <a href="https://github.com/NoyaAdivi/keeply/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/keeply?color=D4EBFB&labelColor=1B2D5C" alt="Last commit"></a>
+  <a href="https://github.com/NoyaAdivi/keeply/search?l=javascript"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/keeply?color=EFEBFD&labelColor=5A4FC0" alt="Top language"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-FDE8EC?labelColor=B2465E" alt="MIT"></a>
 </p>
 
-<h3 align="center">The fridge broke 11 months after you bought it. Where is the receipt?</h3>
+<h3 align="center">Receipts and warranty keeper 🧾</h3>
 
 <p align="center">
-  Keeply keeps every receipt and warranty in one place. Snap a photo, Keeply reads it with OCR,<br>
-  works out when the warranty ends and <b>reminds you before it runs out</b>.<br>
-  Free, no sign up, and everything stays on your own device.
+  Keeply keeps <b>every receipt in one place</b>.<br>Snap a receipt, and the site <b>reads by itself</b> the store, date and total, works out <b>when the warranty ends</b>,<br>and reminds you before it does, with a notification or <b>in your own calendar</b>.
 </p>
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><a href="#how-it-works"><b>📸 Snap</b></a><br><sub>Camera, gallery, PDF, drag and drop or paste</sub></td>
-    <td align="center" width="25%"><a href="#how-it-works"><b>✨ Auto read</b></a><br><sub>Hebrew and English OCR fills the form</sub></td>
-    <td align="center" width="25%"><a href="#reminders"><b>🔔 Reminders</b></a><br><sub>Browser notifications and calendar alerts</sub></td>
-    <td align="center" width="25%"><a href="#privacy"><b>🔒 Private</b></a><br><sub>No server, no account, works offline</sub></td>
+    <td align="center" width="25%"><a href="app.js"><b>📸 Text recognition</b></a><br><sub>Tesseract, Hebrew and English</sub></td>
+    <td align="center" width="25%"><a href="parse.js"><b>🧠 Receipt parsing</b></a><br><sub>store, date, total, warranty</sub></td>
+    <td align="center" width="25%"><a href="app.js"><b>📅 Calendar reminder</b></a><br><sub>ICS file or Google</sub></td>
+    <td align="center" width="25%"><a href="sw.js"><b>📲 Installable app</b></a><br><sub>works offline too</sub></td>
   </tr>
 </table>
 
-<p align="center"><img src="docs/images/home-en.png" width="88%" alt="Keeply home page with stats and a warranty that ends soon"></p>
-
-## Table of contents
-
-[Features](#features) · [How it works](#how-it-works) · [Reminders](#reminders) · [Privacy](#privacy) · [Quick start](#quick-start) · [Tech stack](#tech-stack) · [Project structure](#project-structure) · [Tests](#tests) · [Author](#author)
-
-## Features
-
-| | |
-|---|---|
-| 📸 **Add in seconds** | Take a photo, pick an image or PDF, drag it in or paste it with Ctrl+V. Images are shrunk so storage stays light. |
-| ✨ **Reads the receipt for you** | [Tesseract.js](https://github.com/naptha/tesseract.js) OCR in Hebrew and English finds the store, date, total and even "2 year warranty". Filled fields glow so you can check them. |
-| 🛡️ **Warranty math** | Pick 6 months, 1, 2 or 3 years or any custom length, and the end date is calculated (end of month safe). You can also set it by hand. |
-| 🧾 **Smart library** | Search, filter by status (active, ending soon, expired, none) and category, sort by what ends first. Every card has a live progress ring. |
-| 🔔 **Reminders** | Browser notifications at the time you choose, background checks when installed, and one click export of every warranty to your calendar (.ics with alerts). |
-| 📤 **Share and download** | Share a receipt from your phone, download the original image, add a single warranty to your calendar. |
-| 💾 **Backup and restore** | One JSON file with all receipts and images. Restore on any device. |
-| 📲 **Installable app** | A PWA that works offline, with shortcuts to "New receipt" and "My receipts". |
-| ♿ **Accessible** | A draggable accessibility menu, dark mode, keyboard navigation, screen reader labels, Hebrew and English. |
-
 <p align="center">
-  <img src="docs/images/list-en.png" width="49%" alt="Receipts library with filters and progress rings">
-  <img src="docs/images/detail-en.png" width="49%" alt="A receipt page with warranty details and actions">
+  <a href="https://noyaadivi.github.io/keeply/"><img src="docs/social/keeply-github-en.png" width="100%" alt="Keeply: Receipts and warranty keeper"></a>
 </p>
 
-## How it works
+<p align="center">
+  <a href="https://noyaadivi.github.io/keeply/"><img src="docs/social/screenshot.png" width="100%" alt="Keeply screens, in light and dark mode"></a>
+</p>
+
+<a name="what"></a>
+<p align="center"><a href="#how"><img src="docs/readme/what-en.svg" width="100%" alt="What is Keeply"></a></p>
+
+<table>
+  <tr valign="top">
+    <td valign="top" width="33%">
+      <p><b>📸 Snap and read</b></p>
+      <ul>
+        <li><a href="app.js">Phone camera or an existing photo</a></li>
+        <li><b>In browser OCR</b> in Hebrew and English</li>
+        <li>The photo is shrunk and kept with the receipt</li>
+      </ul>
+    </td>
+    <td valign="top" width="33%">
+      <p><b>🧠 Smart parsing</b></p>
+      <ul>
+        <li>A <a href="parse.js"><b>date</b></a> in any common format</li>
+        <li>The <b>total</b> from "Total" lines</li>
+        <li>The <b>store name</b> and phrases like "2 year warranty"</li>
+        <li>Fixes common OCR mistakes</li>
+      </ul>
+    </td>
+    <td valign="top" width="33%">
+      <p><b>🛡️ Warranty</b></p>
+      <ul>
+        <li>Works out <a href="parse.js"><b>the end date</b></a>, even at month end</li>
+        <li>Status: covered, ending soon, expired</li>
+        <li>A progress bar per item</li>
+        <li><b>Value covered</b> on the home page</li>
+      </ul>
+    </td>
+  </tr>
+  <tr valign="top">
+    <td valign="top" width="33%">
+      <p><b>⏰ Reminders</b></p>
+      <ul>
+        <li><a href="app.js"><b>7 to 60 days</b></a> before the end</li>
+        <li>A browser notification on every visit</li>
+        <li>An <b>ICS file</b> with every reminder for your calendar</li>
+        <li>A Google Calendar link per item</li>
+      </ul>
+    </td>
+    <td valign="top" width="33%">
+      <p><b>💾 Your data</b></p>
+      <ul>
+        <li>Everything in <a href="app.js"><b>IndexedDB</b></a>, photos included</li>
+        <li><b>Backup and restore</b> to a JSON file</li>
+        <li>Search and filter by status and category</li>
+      </ul>
+    </td>
+    <td valign="top" width="33%">
+      <p><b>♿ Accessible and pastel</b></p>
+      <ul>
+        <li><a href="noya-kit.js"><b>A draggable accessibility button</b></a></li>
+        <li><b>Dark mode</b>, Hebrew and English</li>
+        <li>The <a href="styles.css"><b>Nestly</b></a> design</li>
+        <li><a href="faq.js"><b>A searchable FAQ</b></a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<a name="how"></a>
+<p align="center"><a href="#tech-stack"><img src="docs/readme/how-en.svg" width="100%" alt="How it works"></a></p>
+
+</div>
 
 ```mermaid
 flowchart LR
-  A[📸 Photo or PDF] --> B[Shrink image]
-  B --> C[✨ Tesseract OCR<br>Hebrew + English]
-  C --> D[Parser:<br>store, date, total, warranty]
-  D --> E[You check and save]
-  E --> F[(IndexedDB<br>on your device)]
-  F --> G[🔔 Notifications]
-  F --> H[📅 Calendar .ics]
-  F --> I[💾 Backup file]
+  N0(["📸 Snap"])
+  N1(["🔤 In browser OCR"])
+  N2(["🧠 Parse"])
+  N3(["✏️ Check and save"])
+  N4(["🛡️ End date"])
+  N5(["⏰ Reminder"])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+  style N0 fill:#D4EBFB,stroke:#3A8FD0,color:#1B2D5C
+  style N1 fill:#EFEBFD,stroke:#6F63D0,color:#1B2D5C
+  style N2 fill:#DCF5EC,stroke:#2F8F6F,color:#1B2D5C
+  style N3 fill:#D4EBFB,stroke:#3A8FD0,color:#1B2D5C
+  style N4 fill:#EFEBFD,stroke:#6F63D0,color:#1B2D5C
+  style N5 fill:#DCF5EC,stroke:#2F8F6F,color:#1B2D5C
 ```
 
-1. **Snap.** The image is resized in the browser and kept as a JPEG.
-2. **Read.** OCR runs on your device. The parser ([`static/parse.js`](static/parse.js)) understands Israeli date order, fixes common OCR mix ups like `O` instead of `0`, looks for `סה"כ` or `Total` and reads warranty phrases such as `שנתיים אחריות` or `12 months warranty`.
-3. **Remind.** Every receipt gets a status and a reminder date. [`static/reminders.js`](static/reminders.js) decides what is due, and the same code runs in the page and in the service worker.
+<div>
 
-## Reminders
+<p align="center"><sub>Text recognition runs inside the browser, and no photo is sent to a server. Parsing: <a href="parse.js">parse.js</a> · The UI: <a href="app.js">app.js</a></sub></p>
 
-<p align="center"><img src="docs/images/reminders-dark-en.png" width="80%" alt="Reminders page in dark mode"></p>
+<a name="tech-stack"></a>
+<p align="center"><a href="#run-locally"><img src="docs/readme/stack-en.svg" width="100%" alt="Tech stack"></a></p>
 
-Keeply is a static site with no server, so it uses every reminder path a browser offers:
+<p align="center">
+<a href="https://noyaadivi.github.io/keeply/"><img src="https://img.shields.io/badge/HTML5-D4EBFB?style=for-the-badge&logo=html5&logoColor=1B2D5C" alt="HTML5"></a>
+<a href="https://noyaadivi.github.io/keeply/"><img src="https://img.shields.io/badge/CSS3-D4EBFB?style=for-the-badge&logo=css&logoColor=1B2D5C" alt="CSS3"></a>
+<a href="https://noyaadivi.github.io/keeply/"><img src="https://img.shields.io/badge/Vanilla_JS-D4EBFB?style=for-the-badge&logo=javascript&logoColor=1B2D5C" alt="Vanilla JS"></a>
+<a href="https://noyaadivi.github.io/keeply/"><img src="https://img.shields.io/badge/Tesseract.js-DCF5EC?style=for-the-badge&logo=tesseract&logoColor=22745A" alt="Tesseract.js"></a>
+<a href="https://noyaadivi.github.io/keeply/"><img src="https://img.shields.io/badge/IndexedDB-DCF5EC?style=for-the-badge&logo=googlechrome&logoColor=22745A" alt="IndexedDB"></a>
+<a href="https://noyaadivi.github.io/keeply/"><img src="https://img.shields.io/badge/iCalendar-EFEBFD?style=for-the-badge&logo=googlecalendar&logoColor=5A4FC0" alt="iCalendar"></a>
+<a href="https://noyaadivi.github.io/keeply/"><img src="https://img.shields.io/badge/PWA-EFEBFD?style=for-the-badge&logo=pwa&logoColor=5A4FC0" alt="PWA"></a>
+<a href="https://noyaadivi.github.io/keeply/"><img src="https://img.shields.io/badge/GitHub_Pages-FDE8EC?style=for-the-badge&logo=githubpages&logoColor=B2465E" alt="GitHub Pages"></a>
+</p>
 
-| Path | When it fires |
-|---|---|
-| 🔔 In page check | Every time you open Keeply, and every hour while it is open |
-| 🌙 Background check | When Keeply is installed as an app in Chrome or Edge ([Periodic Background Sync](https://developer.mozilla.org/docs/Web/API/Web_Periodic_Background_Synchronization_API)) |
-| 📅 Calendar | Always. Export one warranty or all of them to Google, Outlook or iPhone calendar, with an alert before the end date |
+<a name="run-locally"></a>
+<p align="center"><a href="#contact"><img src="docs/readme/run-en.svg" width="100%" alt="Run it yourself"></a></p>
 
-## Privacy
+1. Get the code: click **Code** above and then **Download ZIP**, or `git clone https://github.com/NoyaAdivi/keeply.git`
+2. In the folder run any static server, for example `npx serve .` or `python -m http.server`
+3. Open the address it prints in the browser, and that's it. No build step and no dependencies.
 
-- Receipts, images and reminders are saved only in your browser ([IndexedDB](https://developer.mozilla.org/docs/Web/API/IndexedDB_API)).
-- There is no server, no account and no analytics. OCR runs on your device.
-- You can ask the browser to protect your storage from automatic clearing, and download a backup any time.
+</div>
 
-## Quick start
-
-**Use it:** open [noyaadivi.github.io/keeply](https://noyaadivi.github.io/keeply/) on your phone or computer. Tap "Try with examples" to see it full of data.
-
-**Run it locally:**
-
-```bash
-git clone https://github.com/NoyaAdivi/keeply.git
-cd keeply
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000`. Any static server works. Opening `index.html` directly also works, but notifications and offline mode need `http`.
-
-## Tech stack
-
-| Part | Choice |
-|---|---|
-| UI | Vanilla HTML, CSS and JavaScript. No build step, no framework |
-| OCR | [Tesseract.js 5](https://github.com/naptha/tesseract.js) with Hebrew and English models, loaded on demand |
-| Storage | IndexedDB for receipts and images, localStorage for settings |
-| Offline and reminders | Service worker, Notifications API, Periodic Background Sync, iCalendar export |
-| Design | Pastel palette, Fredoka and Rubik fonts, confetti, ripples, 3D card tilt and a circle reveal for dark mode |
-| Hosting | GitHub Pages, cost $0 |
-
-## Project structure
+<details>
+<summary><b>📂 Project structure</b></summary>
 
 ```
 keeply/
-├── index.html              # app shell, header, footer, accessibility menu
-├── sw.js                   # offline cache, background reminders, notification clicks
-├── static/
-│   ├── app.js              # router and all pages: home, add, list, receipt, reminders, backup
-│   ├── parse.js            # OCR text parser and warranty date math (tested)
-│   ├── reminders.js        # which reminders are due, shared with the service worker
-│   ├── db.js               # small IndexedDB wrapper
-│   ├── demo.js             # draws example receipts on a canvas
-│   ├── a11y.js             # dark mode and the draggable accessibility menu
-│   ├── motion.js           # page transitions, reveal, ripples, tilt, confetti
-│   ├── style.css
-│   ├── logo.svg
-│   └── manifest.webmanifest
-├── tests/parse.test.js     # node --test
-└── docs/                   # README images
+├── index.html            App shell
+├── app.js                Home, receipts, reminders, snapping
+├── parse.js              Receipt parsing and warranty math
+├── styles.css            Nestly design, animations, dark mode
+├── app.css               Components of this site
+├── core.js               Navigation, sheets, language, toasts
+├── noya-kit.js           Draggable accessibility button + dark mode
+├── noya-app.js           FAQ, installable app
+├── fx.js                 Ripples, sparkles, motion
+├── faq.js                The questions and answers
+├── sw.js                 Service Worker for offline
+├── manifest.webmanifest  Install settings
+├── logo.svg              Animated logo
+└── docs/                 README graphics
 ```
 
-## Tests
+</details>
 
-```bash
-node --test
-```
+<details>
+<summary><b>🙏 Credits</b></summary>
 
-The tests cover Hebrew and English receipts, OCR digit fixes, future dates, warranty phrases, end of month math and every warranty status. They run on every push with [GitHub Actions](https://github.com/NoyaAdivi/keeply/actions/workflows/tests.yml).
+[Tesseract.js](https://tesseract.projectnaptha.com) (Apache 2.0) · Fonts [Rubik](https://fonts.google.com/specimen/Rubik) and [Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL OFL) · Design based on [Nestly](https://github.com/NoyaAdivi/nestly)
+</details>
 
-<p align="center"><img src="docs/images/mobile-en.png" width="300" alt="Keeply on a phone"></p>
+<div>
 
-## Author
+<a name="contact"></a>
+<p align="center"><a href="https://www.linkedin.com/in/noya-adivi/"><img src="docs/readme/footer-en.svg" width="100%" alt="Built by Noya Adivi"></a></p>
 
-Built by **Noya Adivi**, Computer Science student at HIT.
-
-<p>
-  <a href="https://www.linkedin.com/in/noya-adivi"><img src="https://img.shields.io/badge/LinkedIn-Noya_Adivi-DAD5FF?style=for-the-badge&logo=linkedin&logoColor=5548C8" alt="LinkedIn"></a>
-  <a href="https://github.com/NoyaAdivi"><img src="https://img.shields.io/badge/GitHub-NoyaAdivi-FFD5C9?style=for-the-badge&logo=github&logoColor=A8483A" alt="GitHub"></a>
+<p align="center">
+  <a href="https://noyaadivi.github.io/keeply/"><img src="https://img.shields.io/badge/Open_Keeply-D4EBFB?style=for-the-badge&logo=googlechrome&logoColor=1B2D5C" alt="Open Keeply"></a>
+  <a href="https://www.linkedin.com/in/noya-adivi/"><img src="https://img.shields.io/badge/LinkedIn-EFEBFD?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzVBNEZDMCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="LinkedIn"></a>
+  <a href="https://noyaadivi.github.io/noya-website"><img src="https://img.shields.io/badge/Portfolio-DCF5EC?style=for-the-badge&logo=githubpages&logoColor=22745A" alt="Portfolio"></a>
+  <a href="https://github.com/NoyaAdivi"><img src="https://img.shields.io/badge/More_projects-FDE8EC?style=for-the-badge&logo=github&logoColor=B2465E" alt="More projects"></a>
 </p>
 
-Released under the [MIT License](LICENSE).
+</div>

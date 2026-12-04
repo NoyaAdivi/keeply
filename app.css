@@ -63,24 +63,27 @@ mark{ background:var(--sky-m); color:inherit; border-radius:5px; padding:0 2px }
 /* =========================================================
    Keeply · its own look (palette, type, shapes, motion)
    ========================================================= */
-:root{ --navy:#23302f; --navy-2:#2b6a64; --sky:#6bc0b5; --sky-d:#1d756c; --sky-m:#d6f0eb; --sky-l:#f0faf8; --teal:#a1561e; --mint:#fbe8d4; --mint-d:#a1561e; --sand:#ebe5ff; --sand-d:#6650c4; --coral:#b33d3d; --coral-l:#fde2e2; --lilac:#ebe5ff; --lilac-d:#6650c4; --blush:#fde2e2; --blush-d:#b33d3d; --bg:#faf7f0; --bg2:#f2ede0; --ink:#23302f; --muted:#66645a; --line:#e8dfcc; --line-2:#d6c9ab; --grad:linear-gradient(120deg,#cfede7,#f8dcbf,#e3dcff); --grad-2:linear-gradient(120deg,#6bc0b5,#f0ae76,#a897f0,#6bc0b5); --fx-bar:linear-gradient(90deg,#6bc0b5,#f0ae76,#a897f0,#6bc0b5); --press:0 4px 0 #bfd9d2 }
+:root{ --navy:#23302f; --navy-2:#2b6a64; --sky:#6bc0b5; --sky-d:#1d756c; --sky-m:#d6f0eb; --sky-l:#f0faf8; --teal:#a1561e; --mint:#fbe8d4; --mint-d:#a1561e; --sand:#ebe5ff; --sand-d:#6650c4; --coral:#b33d3d; --coral-l:#fde2e2; --lilac:#ebe5ff; --lilac-d:#6650c4; --blush:#fde2e2; --blush-d:#b33d3d; --bg:#faf7f0; --bg2:#f2ede0; --ink:#23302f; --muted:#66645a; --line:#e8dfcc; --line-2:#d6c9ab; --grad:linear-gradient(120deg,#cfede7,#f8dcbf,#e3dcff); --grad-2:linear-gradient(120deg,#b8e3dc,#e0f4f0,#b8e3dc); --fx-bar:linear-gradient(90deg,#b8e3dc,#e0f4f0,#b8e3dc); --press:0 4px 0 #a0d8d0 }
 :root{ --font:"Assistant",system-ui,sans-serif; --head:"Alef","Assistant",system-ui,sans-serif; --r:10px; --r-sm:8px }
-html[data-theme="dark"]{ --navy:#eef7f5; --navy-2:#a8e3da; --sky:#7fd4c8; --sky-d:#7fd4c8; --sky-m:#1b4440; --sky-l:#132f2c; --teal:#f5b27a; --mint:#3f2c1a; --mint-d:#f5b27a; --sand:#28224b; --sand-d:#b8a9ff; --coral:#ff9f9f; --coral-l:#432222; --lilac:#28224b; --lilac-d:#b8a9ff; --blush:#432222; --blush-d:#ff9f9f; --bg:#121716; --bg2:#171e1d; --ink:#eef7f5; --muted:#adbbb8; --line:#2a3634; --line-2:#384846; --grad:linear-gradient(120deg,#4aa498,#d0915a,#8c7ad8); --grad-2:linear-gradient(120deg,#6bc0b5,#f0ae76,#a897f0,#6bc0b5); --fx-bar:linear-gradient(90deg,#6bc0b5,#f0ae76,#a897f0,#6bc0b5); --card:rgba(27,36,34,.92); --solid:#1d2725 }
+html[data-theme="dark"]{ --navy:#eef7f5; --navy-2:#a8e3da; --sky:#7fd4c8; --sky-d:#7fd4c8; --sky-m:#1b4440; --sky-l:#132f2c; --teal:#f5b27a; --mint:#3f2c1a; --mint-d:#f5b27a; --sand:#28224b; --sand-d:#b8a9ff; --coral:#ff9f9f; --coral-l:#432222; --lilac:#28224b; --lilac-d:#b8a9ff; --blush:#432222; --blush-d:#ff9f9f; --bg:#121716; --bg2:#171e1d; --ink:#eef7f5; --muted:#adbbb8; --line:#2a3634; --line-2:#384846; --grad:linear-gradient(120deg,#4aa498,#d0915a,#8c7ad8); --grad-2:linear-gradient(120deg,#3e7670,#2f615b,#3e7670); --fx-bar:linear-gradient(90deg,#3e7670,#2f615b,#3e7670); --card:rgba(27,36,34,.92); --solid:#1d2725 }
 .blobs span:nth-child(1){ background:#d6efea!important }
 .blobs span:nth-child(2){ background:#f9e3cc!important }
 .blobs span:nth-child(3){ background:#e8e2ff!important }
 .blobs span:nth-child(4){ background:#f4eee0!important }
-.bg::after{ background:conic-gradient(from 0deg at 50% 50%,#6bc0b533,#f0ae7633,#a897f033,#6bc0b533)!important }
+.bg::after{ background:conic-gradient(from 0deg at 50% 50%,#b8e3dc33,#e0f4f033,#b8e3dc33)!important }
 ::selection{ background:#d6f0eb; color:#23302f }
 
-/* Keeply: thermal receipt paper. Torn edges, a perforation line and cards that print in */
-.bg{ background-image:radial-gradient(circle,var(--line-2) 1.2px,transparent 1.6px)!important; background-size:14px 14px!important; opacity:.6 }
-.stat{ --zz:8px; padding-bottom:calc(14px + var(--zz))!important;
-  -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--zz)) 100%;
-          mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--zz)) 100% }
+/* Keeply: calm receipts. Cards that print in softly */
 .stat b,.stat strong{ font-family:ui-monospace,"Cascadia Mono",Consolas,monospace; letter-spacing:-.02em }
 #dyn > section.card{ animation:kp-print .7s cubic-bezier(.2,.8,.2,1) both }
 #dyn > section.card:nth-child(2){ animation-delay:.08s } #dyn > section.card:nth-child(3){ animation-delay:.16s } #dyn > section.card:nth-child(4){ animation-delay:.24s }
 @keyframes kp-print{ from{ clip-path:inset(0 0 100% 0); transform:translateY(-8px) } to{ clip-path:inset(0 0 0 0); transform:none } }
-.card{ border-top:2px dashed var(--line-2) }
 h1,h2,h3{ font-weight:700 }
+
+/* Clean pastel: plain background, soft single-color buttons and readable titles */
+.bg{ background-image:none!important; opacity:1!important }
+.bg::after{ display:none!important }
+h1 u,h1 em,.hero h1 span{ background:linear-gradient(120deg,var(--sky-d),var(--navy-2),var(--sky-d))!important; background-size:300% 100%!important; -webkit-background-clip:text!important; background-clip:text!important }
+.btn.primary,.fab,.tab-pill,.chip[aria-pressed="true"],.step > span,.tnav.on,.sc-next,.top-add:not([hidden]){ background:var(--grad-2)!important; background-size:300% 100%!important; color:var(--navy)!important; box-shadow:0 3px 0 var(--sky-m),0 6px 14px -8px color-mix(in srgb,var(--sky-d) 40%,transparent)!important }
+html[data-theme="dark"] .btn.primary,html[data-theme="dark"] .fab,html[data-theme="dark"] .tab-pill,html[data-theme="dark"] .tnav.on,html[data-theme="dark"] .top-add:not([hidden]){ box-shadow:0 3px 0 rgba(0,0,0,.25)!important }
+.blobs span{ opacity:.45!important }

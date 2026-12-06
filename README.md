@@ -97,7 +97,8 @@
       <ul>
         <li><a href="noya-kit.js"><b>A draggable accessibility button</b></a></li>
         <li><b>Dark mode</b>, Hebrew and English</li>
-        <li>The <a href="styles.css"><b>Nestly</b></a> design</li>
+        <li>Its own <a href="theme.css"><b>paper and stamps design</b></a>: a till-roll menu with a torn edge, receipt cards, ink stamps and a printer that prints a receipt and stamps it "covered"</li>
+        <li>A <b>fixed menu</b> that stays in the same place on every page, with one settings button for language, dark mode and help</li>
         <li><a href="faq.js"><b>A searchable FAQ</b></a></li>
       </ul>
     </td>
@@ -165,8 +166,10 @@ keeply/
 ├── index.html            App shell
 ├── app.js                Home, receipts, reminders, snapping
 ├── parse.js              Receipt parsing and warranty math
-├── styles.css            Nestly design, animations, dark mode
+├── styles.css            Shared layout, fixed menu, dark mode
 ├── app.css               Components of this site
+├── theme.css             The site's own design
+├── theme.js              The motion of that design
 ├── core.js               Navigation, sheets, language, toasts
 ├── noya-kit.js           Draggable accessibility button + dark mode
 ├── noya-app.js           FAQ, installable app
@@ -183,7 +186,7 @@ keeply/
 <details>
 <summary><b>🙏 Credits</b></summary>
 
-[Tesseract.js](https://tesseract.projectnaptha.com) (Apache 2.0) · Fonts [Rubik](https://fonts.google.com/specimen/Rubik) and [Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL OFL) · Design based on [Nestly](https://github.com/NoyaAdivi/nestly)
+[Tesseract.js](https://tesseract.projectnaptha.com) (Apache 2.0) · Fonts [Karantina](https://fonts.google.com/specimen/Karantina), [IBM Plex Sans Hebrew](https://fonts.google.com/specimen/IBM+Plex+Sans+Hebrew) and [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono) (SIL OFL) · Design based on [Nestly](https://github.com/NoyaAdivi/nestly)
 </details>
 
 <div>

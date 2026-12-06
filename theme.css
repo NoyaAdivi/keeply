@@ -1,0 +1,123 @@
+/* =====================================================================
+   Keeply · "Paper and stamps" design
+   Receipts on warm paper: torn zigzag edges, dashed lines, numbers in a
+   till-roll font, and a warranty stamp that lands on each new receipt.
+   Loaded after styles.css and app.css. theme.js adds the printer scene.
+   ===================================================================== */
+:root{
+  --k-paper:#fffdf6; --k-ink:#2f3a36; --k-line:#e6dcc8; --k-shadow:rgba(80,64,30,.10);
+  --k-mint:#d3f0e8; --k-mint-d:#2b8473; --k-apri:#fde3cb; --k-apri-d:#b2652b;
+  --k-lav:#e7e1ff; --k-lav-d:#6650c4; --k-rose:#ffe1df; --k-rose-d:#bf4b4b;
+  --k-mono:"IBM Plex Mono",ui-monospace,"Courier New",monospace;
+  --t-display:"Karantina","IBM Plex Sans Hebrew",system-ui,sans-serif;
+  --font:"IBM Plex Sans Hebrew",system-ui,sans-serif; --head:"Karantina","IBM Plex Sans Hebrew",system-ui,sans-serif;
+  --nav-bg:#fffdf6; --nav-ink:#2f3a36; --nav-muted:#6f6a5d; --nav-line:#e6dcc8; --nav-on:#d3f0e8; --nav-on-ink:#1f5f53; --nav-hover:#f6f0e2; --nav-font:"IBM Plex Sans Hebrew",system-ui,sans-serif;
+}
+html[data-theme="dark"]{
+  --k-paper:#232a27; --k-ink:#eef5f1; --k-line:#3a4440; --k-shadow:rgba(0,0,0,.35);
+  --k-mint:#1d3d36; --k-mint-d:#8fe0cc; --k-apri:#45311f; --k-apri-d:#f7bb87;
+  --k-lav:#2c2650; --k-lav-d:#bcaeff; --k-rose:#47282a; --k-rose-d:#ff9e9a;
+  --nav-bg:#1d2421; --nav-ink:#eef5f1; --nav-muted:#a9b6b1; --nav-line:#34403b; --nav-on:#1d3d36; --nav-on-ink:#bff3e6; --nav-hover:#26302c;
+}
+/* warm paper light, no pattern */
+body{ background:radial-gradient(900px 500px at 85% -10%,#e3f5ef 0,transparent 60%),radial-gradient(800px 600px at -10% 110%,#fde9d6 0,transparent 60%),#faf6ec!important }
+html[data-theme="dark"] body{ background:radial-gradient(900px 500px at 85% -10%,#18302b 0,transparent 60%),radial-gradient(800px 600px at -10% 110%,#33261a 0,transparent 60%),#151a18!important }
+.bg{ background:none!important } .blobs,.spark{ display:none!important }
+.floaty{ opacity:.28!important; animation:k-float 12s ease-in-out infinite!important }
+@keyframes k-float{ 50%{ transform:translateY(-22px) rotate(8deg) } }
+
+h1,h2,h3,.brand-txt b{ font-family:var(--t-display)!important; font-weight:700!important; letter-spacing:.3px }
+h1{ font-size:2.3rem } .card-h h2{ font-size:1.55rem!important }
+.stat .n,.big-n,.ring b,.price,.money{ font-family:var(--k-mono)!important; font-variant-numeric:tabular-nums }
+
+/* the menu: a long till roll with a torn edge */
+.topbar{ -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 8px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/16px 8px repeat-x;
+  mask:linear-gradient(#000 0 0) top/100% calc(100% - 8px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/16px 8px repeat-x; border-bottom:0!important }
+.tnav.on,.tab.on{ box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--k-mint-d) 45%,transparent)!important }
+.brand-txt b{ font-size:1.7rem!important }
+@media (min-width:880px){
+  .topbar{ -webkit-mask:linear-gradient(#000 0 0) right/calc(100% - 9px) 100% no-repeat,conic-gradient(from 45deg at left,#0000,#000 1deg 89deg,#0000 90deg) left/9px 18px repeat-y;
+    mask:linear-gradient(#000 0 0) right/calc(100% - 9px) 100% no-repeat,conic-gradient(from 45deg at left,#0000,#000 1deg 89deg,#0000 90deg) left/9px 18px repeat-y; border-inline-end:0!important }
+  [dir=ltr] .topbar{ -webkit-mask:linear-gradient(#000 0 0) left/calc(100% - 9px) 100% no-repeat,conic-gradient(from -135deg at right,#0000,#000 1deg 89deg,#0000 90deg) right/9px 18px repeat-y;
+    mask:linear-gradient(#000 0 0) left/calc(100% - 9px) 100% no-repeat,conic-gradient(from -135deg at right,#0000,#000 1deg 89deg,#0000 90deg) right/9px 18px repeat-y }
+  .brand{ border-bottom-style:dashed!important }
+  .topnav{ counter-reset:k }
+  .tnav::after{ counter-increment:k; content:"0" counter(k); font:500 .78rem var(--k-mono); color:var(--nav-muted); opacity:.7 }
+}
+.tabbar{ border-radius:18px!important }
+
+
+/* ---------- hero: the greeting beside its animated scene (added by theme.js) ---------- */
+.hello.t-hello{ display:grid; grid-template-columns:minmax(0,1fr); gap:6px; padding:22px!important; margin-top:14px; overflow:hidden; isolation:isolate }
+.hello.t-hello .hello-art,.hello.t-hello .mk-scene{ display:none!important }
+.hello.t-hello h1{ font-size:clamp(1.65rem,5.6vw,2.45rem)!important; line-height:1.15!important }
+.t-scene{ position:relative; height:176px; margin-top:6px; pointer-events:none }
+.t-scene svg{ width:100%; height:100%; display:block; overflow:visible }
+.t-scene text{ font-family:var(--t-display); }
+@media (min-width:880px){
+  .hello.t-hello{ grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); grid-template-areas:"d s" "h s" "p s"; column-gap:32px; align-items:center; padding:30px!important }
+  .hello.t-hello .date{ grid-area:d; justify-self:start } .hello.t-hello h1{ grid-area:h } .hello.t-hello .sub{ grid-area:p; align-self:start }
+  .t-scene{ grid-area:s; height:220px; margin:0 }
+}
+/* entrance: sections rise one after the other, only when you move to another screen */
+.t-enter .view > *{ animation:t-in .55s cubic-bezier(.2,.8,.3,1) both!important }
+.t-enter .view > :nth-child(2){ animation-delay:.07s!important } .t-enter .view > :nth-child(3){ animation-delay:.14s!important }
+.t-enter .view > :nth-child(4){ animation-delay:.21s!important } .t-enter .view > :nth-child(n+5){ animation-delay:.28s!important }
+@keyframes t-in{ from{ opacity:0; transform:translateY(18px) } to{ opacity:1; transform:none } }
+.t-enter .t-pop{ animation:t-pop .6s cubic-bezier(.34,1.56,.64,1) both .25s }
+@keyframes t-pop{ from{ opacity:0; transform:scale(.6) } }
+/* the shared shell's small hover jumps are off: buttons only press down a little */
+.btn:hover,.btn.soft:hover,.btn.primary:hover,.chip:hover,.link-btn:hover,.i-btn:hover,.set-row:hover,.stat:hover,.feat:hover{ transform:none!important }
+.btn:active,.chip:active,.i-btn:active{ transform:translateY(2px)!important }
+.btn.primary::after{ display:none!important }
+
+/* hero: a receipt-paper banner */
+.hello.t-hello{ background:var(--k-paper); border:1.5px solid var(--k-line); border-radius:8px }
+.hello .date{ background:var(--k-apri)!important; color:var(--k-apri-d)!important; border-radius:6px!important; letter-spacing:.02em }
+.hello h1 .wave{ animation:none!important }
+.k-receipt{ animation:k-print 7s cubic-bezier(.3,.7,.3,1) infinite }
+@keyframes k-print{ 0%{ transform:translateY(-118px) } 30%,78%{ transform:translateY(0) } 90%{ transform:translate(150px,26px) rotate(10deg); opacity:0 } 100%{ transform:translateY(-118px); opacity:0 } }
+.k-stamp{ transform-box:fill-box; transform-origin:center; opacity:0; animation:k-stamp 7s ease infinite }
+@keyframes k-stamp{ 0%,36%{ opacity:0; transform:scale(2.2) } 42%{ opacity:1; transform:scale(.92) } 46%,80%{ opacity:1; transform:scale(1) } 88%,100%{ opacity:0 } }
+.k-led{ animation:k-blink 1s steps(2) infinite }
+@keyframes k-blink{ 50%{ opacity:.25 } }
+.k-shield{ transform-box:fill-box; transform-origin:center; animation:k-bob 4s ease-in-out infinite }
+@keyframes k-bob{ 50%{ transform:translateY(-8px) rotate(6deg) } }
+.k-bell{ animation:k-ring 3.5s ease-in-out infinite }
+@keyframes k-ring{ 0%,70%,100%{ transform:translate(30px,138px) rotate(0) } 75%{ transform:translate(30px,138px) rotate(-14deg) } 80%{ transform:translate(30px,138px) rotate(12deg) } 85%{ transform:translate(30px,138px) rotate(-8deg) } }
+
+/* cards: receipts with a torn bottom edge */
+.card,.stat{ background:var(--k-paper)!important; border:1.5px solid var(--k-line)!important; border-bottom:0!important; border-radius:8px 8px 0 0!important; box-shadow:none!important; padding-bottom:26px!important;
+  -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 9px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/18px 9px repeat-x;
+  mask:linear-gradient(#000 0 0) top/100% calc(100% - 9px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/18px 9px repeat-x }
+.card-h{ padding-bottom:10px; border-bottom:2px dashed var(--k-line) }
+.stat{ padding-top:20px!important }
+.stat::before{ content:""; position:absolute; top:0; inset-inline:0; height:6px; background:var(--k-mint) }
+.stat:nth-child(2)::before{ background:var(--k-apri) } .stat:nth-child(3)::before{ background:var(--k-lav) }
+.stat .n{ font-size:1.75rem!important; color:var(--k-ink)!important }
+.ring .fg{ stroke:var(--k-mint-d)!important } .ring .bgc{ stroke:var(--k-mint)!important }
+.list .item,.item{ background:transparent!important; border:0!important; border-bottom:1.5px dashed var(--k-line)!important; border-radius:0!important; box-shadow:none!important }
+.list .item:last-child{ border-bottom:0!important }
+.t-emoji,.item .i-main > span:first-child{ border-radius:8px!important }
+/* status pills look like ink stamps */
+.pill{ border-radius:6px!important; border:2px solid currentColor!important; background:transparent!important; font-family:var(--t-display)!important; font-size:.95rem!important; letter-spacing:.3px; transform:rotate(-2deg) }
+.pill.mint{ color:var(--k-mint-d)!important } .pill.blush{ color:var(--k-rose-d)!important } .pill.lilac{ color:var(--k-lav-d)!important }
+
+/* buttons: a stamp pad */
+.btn{ border-radius:10px!important; font-family:var(--font) }
+.btn.primary,.top-add{ background:var(--k-mint)!important; color:#1f5f53!important; border:2px solid color-mix(in srgb,var(--k-mint-d) 55%,transparent)!important; box-shadow:0 3px 0 color-mix(in srgb,var(--k-mint-d) 40%,transparent)!important }
+html[data-theme="dark"] .btn.primary{ color:#d6fff4!important }
+.btn.soft{ background:var(--k-paper)!important; border:1.5px dashed var(--k-line)!important; box-shadow:none!important }
+.chip{ border-radius:8px!important; border-style:dashed!important }
+.chip[aria-pressed="true"]{ background:var(--k-apri)!important; color:var(--k-apri-d)!important; border-style:solid!important; border-color:color-mix(in srgb,var(--k-apri-d) 45%,transparent)!important; box-shadow:none!important }
+.drop{ border-radius:8px!important; background:var(--k-paper)!important; border-color:var(--k-line)!important }
+.drop .big{ animation:k-bob 3s ease-in-out infinite!important }
+.i-btn{ border-radius:8px!important; background:var(--k-paper)!important }
+.page-h h1::after{ height:3px!important; border-radius:0!important; background:none!important; border-bottom:3px dashed var(--k-mint-d); width:100%!important }
+.fab{ border-radius:14px!important; background:var(--k-mint)!important; color:#1f5f53!important; border:2px solid color-mix(in srgb,var(--k-mint-d) 55%,transparent)!important; box-shadow:0 4px 0 color-mix(in srgb,var(--k-mint-d) 40%,transparent)!important }
+.t-enter .card,.t-enter .stat{ animation-name:k-in!important }
+@keyframes k-in{ from{ opacity:0; clip-path:inset(0 0 100% 0); transform:translateY(-8px) } to{ opacity:1; clip-path:inset(0 0 0 0); transform:none } }
+
+/* ---------- calm modes ---------- */
+@media (prefers-reduced-motion:reduce){ .t-scene *,.t-bgfx *,.t-enter .view > *{ animation:none!important } }
+html.nk-still .t-scene *,html.nk-still .t-bgfx *,html.nk-still .t-enter .view > *{ animation:none!important }

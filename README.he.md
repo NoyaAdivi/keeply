@@ -97,7 +97,8 @@
       <ul>
         <li><a href="noya-kit.js"><b>כפתור נגישות שאפשר להזיז</b></a></li>
         <li><b>מצב כהה</b>, עברית ואנגלית</li>
-        <li>עיצוב <a href="styles.css"><b>Nestly</b></a></li>
+        <li><a href="theme.css"><b>עיצוב נייר וחותמות</b></a> משלו: תפריט כמו גליל קופה עם קצה קרוע, כרטיסים כמו קבלות, חותמות דיו ומדפסת שמדפיסה קבלה ומחתימה "באחריות"</li>
+        <li><b>תפריט קבוע</b> שנשאר באותו מקום בכל עמוד, עם כפתור הגדרות אחד לשפה, מצב כהה ועזרה</li>
         <li><a href="faq.js"><b>שאלות נפוצות עם חיפוש</b></a></li>
       </ul>
     </td>
@@ -165,8 +166,10 @@ keeply/
 ├── index.html            מעטפת האתר
 ├── app.js                בית, קבלות, תזכורות, צילום
 ├── parse.js              פענוח קבלה וחישובי אחריות
-├── styles.css            עיצוב Nestly, אנימציות, מצב כהה
+├── styles.css            מבנה משותף, תפריט קבוע, מצב כהה
 ├── app.css               רכיבים של האתר הזה
+├── theme.css             העיצוב הייחודי של האתר
+├── theme.js              האנימציות של העיצוב
 ├── core.js               ניווט, חלונות, שפה, הודעות
 ├── noya-kit.js           כפתור נגישות שאפשר להזיז + מצב כהה
 ├── noya-app.js           שאלות נפוצות, התקנה כאפליקציה
@@ -183,7 +186,7 @@ keeply/
 <details dir="rtl">
 <summary><b>🙏 קרדיטים</b></summary>
 
-[Tesseract.js](https://tesseract.projectnaptha.com) (Apache 2.0) · גופנים [Rubik](https://fonts.google.com/specimen/Rubik) ו־[Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL OFL) · העיצוב מבוסס על [Nestly](https://github.com/NoyaAdivi/nestly)
+[Tesseract.js](https://tesseract.projectnaptha.com) (Apache 2.0) · גופנים [Karantina](https://fonts.google.com/specimen/Karantina), [IBM Plex Sans Hebrew](https://fonts.google.com/specimen/IBM+Plex+Sans+Hebrew) ו־[IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono) (SIL OFL) · העיצוב מבוסס על [Nestly](https://github.com/NoyaAdivi/nestly)
 </details>
 
 <div dir="rtl">

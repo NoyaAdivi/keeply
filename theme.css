@@ -35,15 +35,6 @@ h1{ font-size:2.3rem } .card-h h2{ font-size:1.55rem!important }
   mask:linear-gradient(#000 0 0) top/100% calc(100% - 8px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/16px 8px repeat-x; border-bottom:0!important }
 .tnav.on,.tab.on{ box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--k-mint-d) 45%,transparent)!important }
 .brand-txt b{ font-size:1.7rem!important }
-@media (min-width:880px){
-  .topbar{ -webkit-mask:linear-gradient(#000 0 0) right/calc(100% - 9px) 100% no-repeat,conic-gradient(from 45deg at left,#0000,#000 1deg 89deg,#0000 90deg) left/9px 18px repeat-y;
-    mask:linear-gradient(#000 0 0) right/calc(100% - 9px) 100% no-repeat,conic-gradient(from 45deg at left,#0000,#000 1deg 89deg,#0000 90deg) left/9px 18px repeat-y; border-inline-end:0!important }
-  [dir=ltr] .topbar{ -webkit-mask:linear-gradient(#000 0 0) left/calc(100% - 9px) 100% no-repeat,conic-gradient(from -135deg at right,#0000,#000 1deg 89deg,#0000 90deg) right/9px 18px repeat-y;
-    mask:linear-gradient(#000 0 0) left/calc(100% - 9px) 100% no-repeat,conic-gradient(from -135deg at right,#0000,#000 1deg 89deg,#0000 90deg) right/9px 18px repeat-y }
-  .brand{ border-bottom-style:dashed!important }
-  .topnav{ counter-reset:k }
-  .tnav::after{ counter-increment:k; content:"0" counter(k); font:500 .78rem var(--k-mono); color:var(--nav-muted); opacity:.7 }
-}
 .tabbar{ border-radius:18px!important }
 
 

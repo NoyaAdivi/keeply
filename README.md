@@ -186,7 +186,7 @@ keeply/
 <details>
 <summary><b>🙏 Credits</b></summary>
 
-[Tesseract.js](https://tesseract.projectnaptha.com) (Apache 2.0) · Fonts [Karantina](https://fonts.google.com/specimen/Karantina), [IBM Plex Sans Hebrew](https://fonts.google.com/specimen/IBM+Plex+Sans+Hebrew) and [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono) (SIL OFL) · Design based on [Nestly](https://github.com/NoyaAdivi/nestly)
+[Tesseract.js](https://tesseract.projectnaptha.com) (Apache 2.0) · Fonts [Rubik](https://fonts.google.com/specimen/Rubik) and [Varela Round](https://fonts.google.com/specimen/Varela+Round) (SIL OFL) · Design based on [Nestly](https://github.com/NoyaAdivi/nestly)
 </details>
 
 <div>

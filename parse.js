@@ -10,7 +10,11 @@
   const fromIso = (s) => { const [y, m, d] = String(s).split('-').map(Number); return new Date(y, (m || 1) - 1, d || 1); };
 
   // OCR often reads 0 as O and 1 as l or I inside numbers; fix them next to digits (used only for finding numbers)
-  const cleanDigits = (t) => t.replace(/(?<=\d)[Oo]|[Oo](?=\d)/g, '0').replace(/(?<=\d)[lI|](?=\d)/g, '1');
+  // written without lookbehind so it also runs on iPhones before iOS 16.4
+  const isD = (c) => c >= '0' && c <= '9';
+  const cleanDigits = (t) => t
+    .replace(/[Oo]/g, (m, i, s) => (isD(s[i - 1]) || isD(s[i + 1]) ? '0' : m))
+    .replace(/[lI|]/g, (m, i, s) => (isD(s[i - 1]) && isD(s[i + 1]) ? '1' : m));
 
   function validDate(y, m, d) {
     if (y < 100) y += 2000;

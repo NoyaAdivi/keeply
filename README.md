@@ -98,7 +98,7 @@
         <li><a href="noya-kit.js"><b>A draggable accessibility button</b></a></li>
         <li><b>Dark mode</b>, Hebrew and English</li>
         <li>Its own <a href="theme.css"><b>paper and stamps design</b></a>: a till-roll menu with a torn edge, receipt cards, ink stamps and a printer that prints a receipt and stamps it "covered"</li>
-        <li>A <b>fixed menu</b> that stays in the same place on every page, with one settings button for language, dark mode and help</li>
+        <li>A <b>fixed menu</b> that stays in the same place on every page, with plain buttons for language, dark mode, help and FAQ</li>
         <li><a href="faq.js"><b>A searchable FAQ</b></a></li>
       </ul>
     </td>

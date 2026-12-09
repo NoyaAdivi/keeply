@@ -128,3 +128,32 @@ html[data-theme="dark"] body .nk-tab{background:#CDEDE6!important;color:#3A3345!
 .na-chip[aria-pressed=true]{background:#CDEDE6!important;color:#3A3345!important;border-color:transparent!important;box-shadow:0 6px 16px rgba(58,51,69,.12)!important}
 html:not([data-theme="dark"]) .nb-links a.on{color:rgb(38,117,102)!important}
 html:not([data-theme="dark"]) #dyn section.hello.t-hello p.date{color:rgb(145,82,35)!important}
+
+/* ===== Keeply signature: receipts and ticket stubs ===== */
+body .hello.t-hello{grid-template-columns:1fr!important;grid-template-areas:"d" "h" "p" "s"!important;max-width:640px;margin-inline:auto!important;text-align:center;justify-items:center;border-radius:22px 22px 8px 8px!important}
+body .stats{grid-template-columns:repeat(3,1fr)!important;max-width:900px;margin-inline:auto!important}
+body .stats > .stat{grid-row:auto!important;grid-column:auto!important;border-radius:16px!important;
+ -webkit-mask:radial-gradient(circle 11px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat;
+ mask:radial-gradient(circle 11px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat}
+body .stat b,body .stat strong,body .stat .num{font-family:ui-monospace,"SF Mono",Menlo,monospace!important;letter-spacing:.5px}
+body .card{border-radius:20px 20px 8px 8px!important}
+#faq .na-item{border-radius:8px!important;border-width:0 0 2px!important;background:transparent!important}
+#faq .na-list{max-width:760px;margin-inline:auto;gap:4px!important}
+@media (prefers-reduced-motion:no-preference){
+ body .stats > .stat{animation:kp-print .8s ease-out both}
+ body .stats > .stat:nth-child(2){animation-delay:.15s} body .stats > .stat:nth-child(3){animation-delay:.3s}
+ @keyframes kp-print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+}
+html.nk-still body .stats > .stat{animation:none!important}
+
+@media (max-width:640px){
+ body .stats{grid-template-columns:1fr 1fr!important}
+ body .stats > .ring-card{grid-column:1/-1!important}
+}
+@media (max-width:720px){
+ body .hello.t-hello,body .hello{grid-template-columns:1fr!important;grid-template-areas:"d" "h" "p" "s"!important;max-width:none}
+}
+/* polish 2 */
+html:not([data-theme="dark"]) .na-eye,html:not([data-theme="dark"]) .na-tag{color:#22655B!important}
+.to-top,.na-top{background:#D8F0EA!important;color:#2B7A6E!important;border-color:transparent!important}
+html:not([data-theme="dark"]) #dyn div.chips.scroll button.chip{color:rgb(145,82,35)!important}

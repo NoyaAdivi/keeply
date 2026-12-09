@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NoyaAdivi/keeply/deployments"><img src="https://img.shields.io/badge/GitHub_Pages-live-DCF5EC?labelColor=22745A&logo=githubpages&logoColor=white" alt="GitHub Pages"></a>
-  <a href="https://github.com/NoyaAdivi/keeply/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/keeply?color=D4EBFB&labelColor=1B2D5C" alt="Last commit"></a>
-  <a href="https://github.com/NoyaAdivi/keeply/search?l=javascript"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/keeply?color=EFEBFD&labelColor=5A4FC0" alt="Top language"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-FDE8EC?labelColor=B2465E" alt="MIT"></a>
+  <a href="https://github.com/NoyaAdivi/keeply/deployments"><img src="https://img.shields.io/badge/GitHub_Pages-live-DCF5EC?labelColor=2B7A6E&logo=githubpages&logoColor=white" alt="GitHub Pages"></a>
+  <a href="https://github.com/NoyaAdivi/keeply/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/keeply?color=D8F0EA&labelColor=2B7A6E" alt="Last commit"></a>
+  <a href="https://github.com/NoyaAdivi/keeply/search?l=javascript"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/keeply?color=D8F0EA&labelColor=2B7A6E" alt="Top language"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-FDE8EC?labelColor=2B7A6E" alt="MIT"></a>
 </p>
 
 <h3 align="center">Receipts and warranty keeper 🧾</h3>
@@ -97,7 +97,7 @@
       <ul>
         <li><a href="noya-kit.js"><b>A draggable accessibility button</b></a> in the site's own soft pastels</li>
         <li><b>Dark mode</b>, Hebrew and English</li>
-        <li>Its own <a href="theme.css"><b>paper and stamps design</b></a>: a till-roll menu with a torn edge, receipt cards, ink stamps and a printer that prints a receipt and stamps it "covered"</li>
+        <li>Its own <a href="theme.css"><b>paper and stamps design</b></a>: a till-roll menu with a torn edge, receipt cards, ink stamps and a printer that prints a receipt and stamps it "covered". The home page is one long receipt: a narrow centered column, and the stats print out like ticket stubs with punched sides.</li>
         <li>A <b>fixed menu</b> that stays in the same place on every page, with plain buttons for language, dark mode, help and FAQ</li>
         <li><a href="faq.js"><b>A searchable FAQ</b></a></li>
       </ul>
@@ -123,12 +123,12 @@ flowchart LR
   N2 --> N3
   N3 --> N4
   N4 --> N5
-  style N0 fill:#D4EBFB,stroke:#3A8FD0,color:#1B2D5C
-  style N1 fill:#EFEBFD,stroke:#6F63D0,color:#1B2D5C
-  style N2 fill:#DCF5EC,stroke:#2F8F6F,color:#1B2D5C
-  style N3 fill:#D4EBFB,stroke:#3A8FD0,color:#1B2D5C
-  style N4 fill:#EFEBFD,stroke:#6F63D0,color:#1B2D5C
-  style N5 fill:#DCF5EC,stroke:#2F8F6F,color:#1B2D5C
+  style N0 fill:#D8F0EA,stroke:#2B7A6E,color:#2B7A6E
+  style N1 fill:#EFEBFD,stroke:#6F63D0,color:#2B7A6E
+  style N2 fill:#DCF5EC,stroke:#2F8F6F,color:#2B7A6E
+  style N3 fill:#D8F0EA,stroke:#2B7A6E,color:#2B7A6E
+  style N4 fill:#EFEBFD,stroke:#6F63D0,color:#2B7A6E
+  style N5 fill:#DCF5EC,stroke:#2F8F6F,color:#2B7A6E
 ```
 
 <div>

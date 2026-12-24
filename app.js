@@ -102,7 +102,8 @@
     try {
       setProg(.1, L('טוענים את זיהוי הטקסט (פעם ראשונה לוקח רגע)...', 'Loading text recognition (the first time takes a moment)...'));
       await K().loadScript(OCR);
-      const r = await window.Tesseract.recognize(img, 'heb+eng', { logger: m => { if (m.status === 'recognizing text') setProg(.2 + m.progress * .8, L('קוראים את הקבלה...', 'Reading the receipt...')); } });
+      // errorHandler: without it a failed download leaves the sheet loading forever
+      const r = await new Promise((ok, no) => { window.Tesseract.recognize(img, 'heb+eng', { logger: m => { if (m.status === 'recognizing text') setProg(.2 + m.progress * .8, L('קוראים את הקבלה...', 'Reading the receipt...')); }, errorHandler: no }).then(ok, no); });
       text = r.data.text || '';
     } catch (e) { console.warn(e); toast(L('🤖 לא הצלחנו לקרוא את הטקסט, אפשר למלא ידנית', '🤖 Could not read the text, you can fill it in')); }
     const p = P().parseReceipt(text);

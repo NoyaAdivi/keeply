@@ -25,6 +25,9 @@
   Keeply keeps <b>every receipt in one place</b>.<br>Snap a receipt, and the site <b>reads by itself</b> the store, date and total, works out <b>when the warranty ends</b>,<br>and reminds you before it does, with a notification or <b>in your own calendar</b>.
 </p>
 
+<!-- new -->
+<p align="center"><a href="https://noyaadivi.github.io/keeply/"><b>✨ New:</b></a> ↩️ Days left to return · 🛠️ A ready message to the store when something breaks · 📊 Spending by category · 📎 Drag, drop and paste receipts</p>
+
 <table align="center">
   <tr>
     <td align="center" width="25%"><a href="app.js"><b>📸 Text recognition</b></a><br><sub>Tesseract, Hebrew and English</sub></td>

@@ -157,3 +157,14 @@ html.nk-still body .stats > .stat{animation:none!important}
 html:not([data-theme="dark"]) .na-eye,html:not([data-theme="dark"]) .na-tag{color:#22655B!important}
 .to-top,.na-top{background:#D8F0EA!important;color:#2B7A6E!important;border-color:transparent!important}
 html:not([data-theme="dark"]) #dyn div.chips.scroll button.chip{color:rgb(145,82,35)!important}
+
+/* ---------- ways to add, spending and returns ---------- */
+.adds{ display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr)); gap:12px } .adds button{ display:grid; justify-items:center; gap:4px; padding:24px 12px; border-radius:18px; background:var(--k-mint); border:2px dashed color-mix(in srgb,var(--k-mint-d) 35%,transparent); text-align:center; transition:translate .25s cubic-bezier(.3,1.6,.5,1) } .adds button:hover{ translate:0 -4px } .adds button:nth-child(2){ background:var(--k-apri); border-color:color-mix(in srgb,var(--k-apri-d) 35%,transparent) } .adds button:nth-child(3){ background:var(--k-lav); border-color:color-mix(in srgb,var(--k-lav-d) 35%,transparent) }
+.adds span{ font-size:2.2rem } .adds small{ color:var(--muted) }
+body.dropping::after{ content:"🧾"; position:fixed; inset:14px; z-index:80; display:grid; place-items:center; font-size:5rem; border-radius:28px; border:4px dashed var(--k-mint-d); background:color-mix(in srgb,var(--k-mint) 85%,transparent); pointer-events:none }
+.sum{ font-size:1.15rem; font-weight:600 } .spend{ list-style:none; margin:12px 0 0; padding:0; display:grid; gap:4px } .spend button{ width:100%; display:grid; grid-template-columns:128px 1fr 96px; align-items:center; gap:12px; padding:8px 6px; border-radius:10px; text-align:start } .spend button:hover{ background:color-mix(in srgb,var(--k-mint) 40%,transparent) } .spend b{ font-weight:600; text-align:end; font-variant-numeric:tabular-nums }
+.sp-b{ height:16px } .sp-b i{ display:block; height:100%; width:var(--w); border-start-end-radius:4px; border-end-end-radius:4px; background:#7CCBB9; animation:grow .8s cubic-bezier(.3,1.2,.5,1) both; animation-delay:calc(var(--i) * 80ms); transform-origin:inline-start } html[data-theme="dark"] .sp-b i{ background:#4f9c8b }
+@media (max-width:520px){ .spend button{ grid-template-columns:104px 1fr 84px; gap:8px; font-size:.92rem } }
+.item .meta .back-t{ background:var(--k-apri)!important; color:var(--k-apri-d)!important }
+.wbar i{ background:#8AD3C2!important } .s-soon .wbar i{ background:#F4BE92!important }
+html:not([data-theme="dark"]) .back-t{ color:#8a4a18!important }
